@@ -1,14 +1,17 @@
-- 👋 Hi, I’m @MTM-dev2000
-- 👀 I’m interested in Data Analysis, python, Ai, Machine learning 
-- 🌱 I’m currently learning Ai, modeling, mathematics, data science 
-- 💞️ I’m looking to collaborate on studying, working 
-- 📫 How to reach me
+- 📊 Hi 👋, I am Mohamed Mansour
+-  junior data engineer and BI developer.
+- 🎓 Engineering graduate, 2026 — Cyber Security & Data Analysis, Minufiya University.
+- 📚 ITI trainee now, Business Intelligence & Analytics Engineering track.
+- 🛠️ I build the layer behind the dashboard: ETL pipelines, dimensional models and data warehouses, then the reports on top.
+- 💻 Python (Pandas, NumPy) · SQL Server · Power BI (DAX) · ETL · Data warehousing
+- 📈 Open to data engineering and BI work in Egypt or remote.
+- 📫 How to reach me: LinkedIn، Facebook، Email
+
 - linkedin --> https://www.linkedin.com/in/mohamed-mansour-ab8a76276
 - facebook --> https://www.facebook.com/share/1BcgSDTr1S/
-- 😄 Pronouns: MTM
+
   
 
-<!---
-MTM-dev2000/MTM-dev2000 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+
+
+
